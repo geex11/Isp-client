@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994503006106",
+    "project_id": "isp-payment-and-renewal-system",
+    "storage_bucket": "isp-payment-and-renewal-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994503006106:android:8076a59e54dd8f2455cc23",
+        "android_client_info": {
+          "package_name": "com.isp.clientapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdcf7eRdsNMtlQM95oMzOMFySWnwR0ctY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
